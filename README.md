@@ -105,7 +105,7 @@ project-root/
 ### Basic Usage
 
 ```bash
-python adversarial_attacks_iiot.py
+python evasion_attack.py
 ```
 
 ### Expected Output
